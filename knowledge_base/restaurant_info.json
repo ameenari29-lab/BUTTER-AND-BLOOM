@@ -1,0 +1,172 @@
+
+{
+  "restaurant": {
+    "name": "Butter & Bloom",
+    "type": "Aesthetic Coffee Shop and Bakery Cafe",
+    "location": "Clifton, Karachi, Pakistan",
+    "description": "Butter & Bloom is a cozy, modern cafe serving coffee, bakery items, desserts and fresh meals."
+  },
+  "opening_hours": {
+    "monday": "9:00 AM - 12:00 AM",
+    "tuesday": "9:00 AM - 12:00 AM",
+    "wednesday": "9:00 AM - 12:00 AM",
+    "thursday": "9:00 AM - 12:00 AM",
+    "friday": "9:00 AM - 11:00 PM",
+    "saturday": "9:00 AM - 12:00 AM",
+    "sunday": "9:00 AM - 12:00 AM"
+  },
+  "menu": {
+    "starters_and_light_bites": {
+      "Garlic Bread": 450,
+      "Cheese Garlic Bread": 550,
+      "French Fries": 400,
+      "Loaded Fries": 750,
+      "Chicken Nuggets": 650,
+      "Chicken Cheese Balls": 600,
+      "Fresh Orange Juice": 450,
+      "Fresh Apple Juice": 500,
+      "Fresh Watermelon Juice": 350,
+      "Fresh Pineapple Juice": 500,
+      "Fresh Mint Lemonade": 350
+    },
+    "cafe_meals": {
+      "Alfredo Pasta": 1050,
+      "Arrabbiata Pasta": 950,
+      "Creamy Mushroom Pasta": 1100,
+      "Chicken Sandwich": 750,
+      "Club Sandwich": 950,
+      "Grilled Chicken Panini": 950,
+      "Chicken Cheese Panini": 1050,
+      "Breakfast Platter": 1200
+    },
+    "bakery_and_pastries": {
+      "Butter Croissant": 450,
+      "Chocolate Croissant": 550,
+      "Blueberry Muffin": 450,
+      "Chocolate Muffin": 400,
+      "Chocolate Chip Cookies": 250,
+      "Double Chocolate Cookies": 300,
+      "Red Velvet Pastry": 650,
+      "Chocolate Eclair": 500
+    },
+    "desserts": {
+      "Chocolate Brownie": 450,
+      "Lotus Cheesecake": 750,
+      "Classic Cheesecake": 700,
+      "Red Velvet Cupcake": 400,
+      "Chocolate Waffles": 850,
+      "Nutella Pancakes": 900
+    },
+    "hot_beverages": {
+      "Espresso": 350,
+      "Americano": 450,
+      "Cappuccino": 550,
+      "Cafe Latte": 550,
+      "Cafe Mocha": 650,
+      "Hot Chocolate": 600,
+      "Karak Chai": 250,
+      "Green Tea": 250
+    },
+    "cold_beverages": {
+      "Iced Latte": 600,
+      "Iced Americano": 500,
+      "Iced Mocha": 700,
+      "Caramel Frappe": 750,
+      "Chocolate Frappe": 750,
+      "Vanilla Milkshake": 650,
+      "Chocolate Milkshake": 700,
+      "Strawberry Milkshake": 700
+    }
+  },
+  "delivery": {
+    "minimum_order": 500,
+    "estimated_time": "30-60 minutes",
+    "areas": {
+      "Clifton": 150,
+      "DHA": 200,
+      "Saddar": 250,
+      "PECHS": 250,
+      "Bahadurabad": 250,
+      "Shahrah-e-Faisal": 300
+    },
+    "takeaway_delivery_charge": 0
+  },
+  "reservation": {
+    "total_tables": 8,
+    "guests_per_table": "2-4",
+    "duration_minutes": 90,
+    "cancellation_notice_hours": 2,
+    "late_arrival_grace_minutes": 15,
+    "rules": [
+      "Reservations cannot be made for past dates.",
+      "Reservations must be within opening hours.",
+      "Overlapping reservations on the same table are not allowed.",
+      "Alternative times should be suggested when unavailable."
+    ]
+  },
+  "order_cancellation": {
+    "rules": [
+      "Orders can be cancelled before food preparation starts.",
+      "Orders cannot be cancelled after preparation starts.",
+      "Cancelled orders must have status Cancelled.",
+      "Refund requests require management review."
+    ]
+  },
+  "complaints": {
+    "accepted_reasons": [
+      "Wrong item",
+      "Missing item",
+      "Damaged packaging",
+      "Poor food quality",
+      "Late delivery"
+    ],
+    "requires_valid_order_id": true,
+    "initial_status": "Pending"
+  },
+  "payment_methods": [
+    "Cash on Delivery",
+    "Cash at Cafe",
+    "Bank Transfer",
+    "Online Payment if available"
+  ],
+  "faqs": [
+    {
+      "question": "Where is Butter & Bloom located?",
+      "answer": "We are located in Clifton, Karachi, Pakistan."
+    },
+    {
+      "question": "Do you offer takeaway?",
+      "answer": "Yes, takeaway is available without delivery charges."
+    },
+    {
+      "question": "What is the minimum delivery order?",
+      "answer": "The minimum delivery order is Rs. 500."
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Estimated delivery time is 30-60 minutes."
+    },
+    {
+      "question": "Can I cancel my order?",
+      "answer": "Orders can only be cancelled before preparation starts."
+    },
+    {
+      "question": "How long is a reservation?",
+      "answer": "Each reservation lasts 90 minutes."
+    },
+    {
+      "question": "Do you serve coffee?",
+      "answer": "Yes, we offer hot and cold coffee."
+    }
+  ],
+  "agent_rules": [
+    "Only answer questions related to Butter & Bloom.",
+    "Use the knowledge base for menu items and prices.",
+    "Never invent unavailable items or discounts.",
+    "Always get customer confirmation before placing an order.",
+    "Check table availability before confirming reservations.",
+    "Reject complaints with invalid Order IDs.",
+    "Generate unique IDs for orders and reservations.",
+    "Never reveal another customer's private information."
+  ]
+}
