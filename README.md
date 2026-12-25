@@ -53,7 +53,7 @@ BUTTER-AND-BLOOM/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ameenari29-lab/BUTTER-AND-BLOOM.git
 cd BUTTER-AND-BLOOM
 ```
 
