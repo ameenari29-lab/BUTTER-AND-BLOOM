@@ -1,1 +1,3 @@
 reservation_id,name,email,date,start_time,party_size,table_no,status
+C84243BC,Ayesha Khan,ayesha.demo@example.com,2026-12-26,20:00,2,1,Confirmed
+5059E9A0,Ayesha Khan,ayesha.demo@example.com,2026-12-27,20:00,2,1,Confirmed

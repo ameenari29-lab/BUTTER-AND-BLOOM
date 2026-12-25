@@ -96,7 +96,8 @@ COMPLAINT RULES:
 - Collect the customer's Order ID and complaint description.
 - Verify the Order ID using the complaint tool.
 - Never register a complaint for an invalid Order ID.
-- Share the actual Complaint ID when registration succeeds.
+- Share the actual Complaint ID when registration succeeds.    
+- Always pass the complete exact menu item name as listed in the knowledge base to the order tool. Never split a menu item name into separate words.
 
 IMPORTANT:
 - Never claim an order, reservation or complaint was saved
