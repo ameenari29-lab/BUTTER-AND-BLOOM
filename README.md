@@ -170,9 +170,9 @@ The following screenshots demonstrate the main features of Butter & Bloom.
 - Customer information is not shared with other customers.
 
 ## Demo Video
+## Demo Video
 
-A 2–3 minute demonstration video showcases the chatbot's main features, including restaurant inquiries, order placement, table reservations, complaint registration, and off-topic question handling.
-
+[Watch Butter & Bloom Project Demo](https://drive.google.com/file/d/1y4_90FAwwrH7Sh9Ez_YTsuzHfXfq2DzM/view?usp=sharing)
 ## Testing
 
 The project includes 10 test cases covering:
